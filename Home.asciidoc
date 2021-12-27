@@ -1,6 +1,6 @@
 = Deutsch
 
-== Anleitung für Studenten
+== [[Link Text|Anleitung für Studenten]]
 == Anleitung für Dozenten
 
 = English
