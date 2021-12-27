@@ -1,6 +1,6 @@
 = Deutsch
 
-== [[Link Text|Anleitung für Studenten]]
+== https://github.com/thm-mni-ii/digital-classroom/wiki/Anleitung-f%C3%BCr-Studenten[Anleitung für Studenten]
 == Anleitung für Dozenten
 
 = English
