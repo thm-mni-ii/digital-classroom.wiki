@@ -1,5 +1,15 @@
 = Deutsch
 
+Der digitale Übungsraum (nachfolgend "das System") soll Dozenten, Tutoren und Studenten bei digitalen, videokonferenzgestützten Praktika und Gruppenarbeiten helfen.
+
+Die Benutzer können spontan BigBlueButton-Konferenzen erzeugen bzw. laufenden Konferenzen beitreten. Aus der Hauptansicht (1) des Übungsraumes ist sichtbar welche Benutzer am Übungsraum teilnehmen und wer sich in welcher Konferenz befindet.
+
+Studierende können Fragen via "Tickets" an Dozenten bzw. Tutoren (nachfolgend Betreuer) stellen und ggf. eine existierende Konferenz als Referenz hinterlegen. Die Betreuer können sich die Tickets zuweisen und den Konferenzen der Studierenden per Mausklick beitreten, oder den Fragesteller zu einer neuen Konferenz einladen.
+
+Es ist außerdem möglich ein Plenum - eine dauerhafte BBB-Konferenz - einzurichten, in welche neu beitretende Benutzer automatisch eingeladen werden. Diese kann z.B. für Ankündigungen der Betreuer an alle Kursteilnehmer genutzt werden.
+
+== Allgemein
+
 * https://github.com/thm-mni-ii/digital-classroom/wiki/Anleitung-f%C3%BCr-Studenten[Anleitung für Studenten]
 * https://github.com/thm-mni-ii/digital-classroom/wiki/Anleitung-f%C3%BCr-Dozenten[Anleitung für Dozenten]
 
