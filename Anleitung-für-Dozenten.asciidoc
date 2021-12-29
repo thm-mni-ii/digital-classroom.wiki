@@ -1,1 +1,21 @@
 = Anleitung für Dozenten
+
+Hier werden die zusätzlichen Funktionen für Dozenten und Tutoren (Betreuer) beschrieben. Für die grundlegenden Funktionen schauen Sie bitte hier: https://github.com/thm-mni-ii/digital-classroom/wiki/Anleitung-f%C3%BCr-Studenten[Anleitung für Studenten]
+
+== Konferenzen
+
+Betreuer können zusätzlich zu normalen Konferenzen ein Plenum erstellen. Dieses wird, wie vorher gezeigt, schwarz umrandet und immer oben in der Liste angezeigt. Alle Benutzer im Übungsraum werden automatisch ins Plenum eingeladen.
+
+image::img/Prof_Konferenzen.png[Konferenzen]
+
+== Tickets
+
+Als Betreuer können Tickets zugewiesen werden und eine Benachrichtigung für neue Tickets erzeugt werden. Das Zuweisen eines Betreuers hat keine Auswirkungen auf die Funktionalitäten.
+
+image::img/Tutor_Ticket.png[Tickets]
+
+1. Benachrichtigungen umschalten. Standard: Aus.
+2. Zugewiesener Betreuer und Schaltfläche zum neu zuweisen.
+3. Menü zum Zuweisen eines Betreuers.
+4. Konferenz beitreten. (falls vorhanden)
+5. Benutzer in Konferenz einladen. (falls keine verlinkt ist)
