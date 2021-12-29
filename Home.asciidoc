@@ -1,5 +1,6 @@
 = Der digitale Übungsraum
 
+:icons: font
 :nofooter:
 
 Der digitale Übungsraum (nachfolgend "das System") soll Dozenten, Tutoren und Studenten bei digitalen, videokonferenzgestützten Praktika und Gruppenarbeiten helfen.
@@ -11,6 +12,11 @@ image::img/Student.png[Klassenraum aus studentischer Sicht]
 Studierende können Fragen via "Tickets" an Dozenten bzw. Tutoren (nachfolgend Betreuer) stellen und ggf. eine existierende Konferenz als Referenz hinterlegen. Die Betreuer können sich die Tickets zuweisen und den Konferenzen der Studierenden per Mausklick beitreten, oder den Fragesteller zu einer neuen Konferenz einladen.
 
 Es ist außerdem möglich ein Plenum - eine dauerhafte BBB-Konferenz - einzurichten, in welche neu beitretende Benutzer automatisch eingeladen werden. Diese kann z.B. für Ankündigungen der Betreuer an alle Kursteilnehmer genutzt werden.
+
+== Wichtig
+
+Um Konferenzen beitreten zu können und Einladungen anzunehmen, müssen Benachrichtigungen und Popups im Browser erlaubt werden. Ggf. wird die Anfrage beim ersten Konferenzbeitritt gestellt.
+
 
 == Beitritt
 
