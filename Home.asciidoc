@@ -26,3 +26,7 @@ Der Beitritt in den ditialen Übungsraum erfolgt immer über eine sog. Gateway. 
 
 * https://github.com/thm-mni-ii/digital-classroom/wiki/Anleitung-f%C3%BCr-Studenten[Anleitung für Studenten]
 * https://github.com/thm-mni-ii/digital-classroom/wiki/Anleitung-f%C3%BCr-Dozenten[Anleitung für Dozenten und Tutoren]
+
+== Kontakt
+
+Bei Fragen oder Bugmeldungen kontaktieren Sie mailto:dominik.kroell@mni.thm.de[Dominik Kröll], oder erstellen Sie ein entsprechendes https://github.com/thm-mni-ii/digital-classroom/issues[Issue]
