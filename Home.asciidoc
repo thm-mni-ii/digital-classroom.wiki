@@ -12,10 +12,11 @@ Studierende können Fragen via "Tickets" an Dozenten bzw. Tutoren (nachfolgend B
 
 Es ist außerdem möglich ein Plenum - eine dauerhafte BBB-Konferenz - einzurichten, in welche neu beitretende Benutzer automatisch eingeladen werden. Diese kann z.B. für Ankündigungen der Betreuer an alle Kursteilnehmer genutzt werden.
 
-== Allgemein
+== Beitritt
+
+Der Beitritt in den ditialen Übungsraum erfolgt immer über eine sog. Gateway. Das kann zum Beispiel https://github.com/bigbluebutton/greenlight[Greenlight] oder https://github.com/THM-Health/PILOS[PILOS] sein. Die Benutzerdaten und Rollen werden von der Gateway via https://docs.bigbluebutton.org/dev/api.html[BBB-API] übergeben.
+
+== Benutzeranleitungen
 
 * https://github.com/thm-mni-ii/digital-classroom/wiki/Anleitung-f%C3%BCr-Studenten[Anleitung für Studenten]
-* https://github.com/thm-mni-ii/digital-classroom/wiki/Anleitung-f%C3%BCr-Dozenten[Anleitung für Dozenten]
-
-= English
-
+* https://github.com/thm-mni-ii/digital-classroom/wiki/Anleitung-f%C3%BCr-Dozenten[Anleitung für Dozenten und Tutoren]
