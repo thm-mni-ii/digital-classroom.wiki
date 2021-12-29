@@ -7,6 +7,8 @@ Hier werden die grundlegenden Funktionen des digitalen Übungsraumes erläutert,
 
 Konferenzen können von jedem erzeugt werden. Der Ersteller einer Konferenz, oder Betreuer, können diese beenden. Konferenzen können unsichtbar geschaltet sein, diese werden dann nur Betreuern und bereits beigetretenen Benutzern angezeigt. Andere Studenten können nur auf Einladung beitreten.
 
+Das Plenum, falls vorhanden, wird mit Rahmen dargestellt.
+
 Das folgende Bild zeigt die grundlegenden Konferenzfunktionen des digitalen Übungsraumes.
 
 image::img/Konferenzen.png[Konferenzfunktionen] 
@@ -19,4 +21,33 @@ image::img/Konferenzen.png[Konferenzfunktionen]
     - Mülleimer: Konferenz beenden (Nur Ersteller und Betreuer)
     - Gelbes Symbol ("Logout"): Konferenz verlassen (Nur Konferenzteilnehmer)
     - Blaues Symbol ("Open"): Konferenz beitreten (Nicht-Teilnehmer) bzw. Tab fokussieren (Teilnehmer)
-5. Teilnehmerliste. Per Mouse-Over werden die Namen eingeblendet. 
+5. Teilnehmerliste. Per Mouse-Over werden die Namen eingeblendet.
+
+== Tickets
+
+Alle Teilnehmer können Tickets erzeugen. Es wird ein Titel bzw. eine Frage eingetragen und ggf. eine Konferenz hinterlegt.
+
+image:img/Tickets.png[Tickets] 
+
+1. Ticket erstellen. Per Dialog werden Titel und ggf. verlinkte Konferenz ausgewählt.
+2. Titel bzw. Frage des Tickets.
+3. Ersteller des Tickets.
+4. Bearbeiter des Tickets.
+5. Steuerelemente - von links nach rechts:
+    - Konferenz beitreten (mit Pfeil): Tritt der Konferenz bei oder fokussiert den Tab. (Falls Konferenz verlinkt)
+    - Konferenz verlinken (mit Kette): Ändert die verlinkte Konferenz und kann ggf. eine neue erzeugen. (Nur Ticketersteller)
+    - Stift: Ändern des Titels und der Konferenz. (Nur Ticketersteller)
+    - Mülleimer: Ticket löschen. (Nur Betreuer und Ticketersteller)
+6. Geänderte Referenz der Konferenz, da Ticket #2 darauf verweist.
+
+== Teilnehmerliste
+
+Teilnehmer werden hier mit Avatar, Rolle und Name angezeigt. Benutzer können sich vor Studenten in der Liste verbergen. Außerdem können andere Benutzer zu einer Konferenz eingeladen, oder Ihnen beigetreten werden.
+
+image::img/Benutzer.png[Benutzer]
+
+1. Aktuelle Rolle
+2. Rolle eines Benutzers
+3. Name eines Benutzers
+4. Eigene Sichtbarkeit umschalten
+5. Links: Benutzer zu Konferenz einladen. Rechts: Konferenz des Benutzers beitreten (falls vorhanden)
