@@ -1,3 +1,22 @@
 = Anleitung für Studenten
 Dominik Kröll <dominik.kroell@mni.thm.de>
 
+Hier werden die grundlegenden Funktionen des digitalen Übungsraumes erläutert, die jedem Benutzer zur Verfügung stehen.
+
+== Konferenzen
+
+Konferenzen können von jedem erzeugt werden. Der Ersteller einer Konferenz, oder Betreuer, können diese beenden. Konferenzen können unsichtbar geschaltet sein, diese werden dann nur Betreuern und bereits beigetretenen Benutzern angezeigt. Andere Studenten können nur auf Einladung beitreten.
+
+Das folgende Bild zeigt die grundlegenden Konferenzfunktionen des digitalen Übungsraumes.
+
+image::img/Konferenzen.png[Konferenzfunktionen] 
+
+1. Konferenz erstellen: Es kann per Dialog ein Name für die Konferenz vergeben und die initiale Sichtbarkeit festgelegt werden.
+2. Titel der Konferenz
+3. Ersteller der Konferenz, oder referenzieredes Ticket.
+4. Steuerelemente - von oben nach unten und links nach rechts:
+    - Auge: Konferenz unsichtbar / sichtbar schalten (Nur Ersteller)
+    - Mülleimer: Konferenz beenden (Nur Ersteller und Betreuer)
+    - Gelbes Symbol ("Logout"): Konferenz verlassen (Nur Konferenzteilnehmer)
+    - Blaues Symbol ("Open"): Konferenz beitreten (Nicht-Teilnehmer) bzw. Tab fokussieren (Teilnehmer)
+5. Teilnehmerliste. Per Mouse-Over werden die Namen eingeblendet. 
