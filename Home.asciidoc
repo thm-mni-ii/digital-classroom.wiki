@@ -1,4 +1,4 @@
-= Deutsch
+= Der digitale Übungsraum
 
 Der digitale Übungsraum (nachfolgend "das System") soll Dozenten, Tutoren und Studenten bei digitalen, videokonferenzgestützten Praktika und Gruppenarbeiten helfen.
 
