@@ -5,7 +5,7 @@
 
 Der digitale Übungsraum soll Dozenten, Tutoren und Studenten bei digitalen, videokonferenzgestützten Praktika und Gruppenarbeiten helfen.
 
-Die Benutzer können spontan BigBlueButton-Konferenzen erzeugen bzw. laufenden Konferenzen beitreten. Aus der Hauptansicht (1) des Übungsraumes ist sichtbar welche Benutzer am Übungsraum teilnehmen und wer sich in welcher Konferenz befindet.
+Die Benutzer können spontan BigBlueButton-Konferenzen erzeugen bzw. laufenden Konferenzen beitreten. Aus der Hauptansicht (siehe Screenshot) des Übungsraumes ist sichtbar welche Benutzer am Übungsraum teilnehmen und wer sich in welcher Konferenz befindet.
 
 image::img/Student.png[Klassenraum aus studentischer Sicht] 
 
